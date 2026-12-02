@@ -50,3 +50,5 @@ The app is suitable for everyone and collects no data from anyone, including chi
 ## Changes
 
 If this policy changes, the new version is published here and in the app (Settings → About → Privacy).
+
+_Applies to Books 1.1._

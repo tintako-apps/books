@@ -34,4 +34,4 @@ If these terms change, the new version is published here and in the app (Setting
 
 app@tintako.com
 
-_Applies to Books 1.0._
+_Applies to Books 1.1._

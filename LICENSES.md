@@ -14,9 +14,8 @@ Books uses these open source parts. The full license texts are in the app (Setti
 | JSpecify | 1.0.0 | Apache 2.0 | jspecify.dev |
 | Koi | 0.5.5 | Apache 2.0 | github.com/mcxiaoke/kotlin-koi |
 | ZXing core | 3.5.4 | Apache 2.0 | github.com/zxing/zxing |
-| Tabler Icons | — | MIT | tabler.io/icons |
 | Lato font | — | SIL Open Font License 1.1 | latofonts.com |
 
 The list comes from the build's dependency report.
 
-_Applies to Books 1.0._
+_Applies to Books 1.1._

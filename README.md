@@ -32,8 +32,8 @@ Fully offline. The app has no internet permission and no storage permissions: yo
 
 ## Install
 
-**Latest version: 1.0** · [Download Books-1.0.apk](https://github.com/tintako-apps/books/releases/latest)
+**Latest version: 1.1** · [Download Books-1.1.apk](https://github.com/tintako-apps/books/releases/latest)
 
 Download the latest APK from Releases and install it on your device.
 
-**Updating:** Books 1.0 installs over version 0.8.1 or later and keeps your books, places and bookmarks. Versions before 0.8.1 used a different signing key: there, export a backup in Settings first, uninstall Books, install the new APK, choose your book folder again and import the backup in Settings → Backup.
+**Updating:** Books 1.1 installs over version 0.8.1 or later and keeps your books, places and bookmarks. Versions before 0.8.1 used a different signing key: there, export a backup in Settings first, uninstall Books, install the new APK, choose your book folder again and import the backup in Settings → Backup.
